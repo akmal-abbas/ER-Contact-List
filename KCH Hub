@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Emergency Numbers - Select to Call</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    h1 { font-size: 24px; }
+    h2, h3 { color: red; margin-top: 30px; }
+    ul { list-style: none; padding-left: 0; }
+    li { margin-bottom: 8px; }
+    a { text-decoration: none; color: blue; }
+  </style>
+</head>
+<body>
+  <h1>Emergency Numbers - Select to Call</h1>
+
+  <h2>AMY Essential Contact</h2>
+  <ul>
+    <li><a href="tel:+60392120091">OCC Line 1</a></li>
+    <li><a href="tel:+60392120092">OCC Line 2</a></li>
+    <li><a href="tel:+601156762842">MOCC</a></li>
+    <li><a href="tel:+60392120093">Emergency Management Centre</a></li>
+  </ul>
+
+  <h2>Local Agencies Emergency Contacts</h2>
+
+  <h3>Fire</h3>
+  <ul>
+    <li><a href="tel:+60826120423">KIA Airport Fire Rescue Services – (Watch Room)</a></li>
+    <li><a href="tel:+6082362160">Jabatan Bomba & Penyelamat Malaysia (JBPM)</a></li>
+  </ul>
+
+  <h3>Police / Security Forces</h3>
+  <ul>
+    <li><a href="tel:+6082627440">Royal Malaysian Police – Balai Polis KIA</a></li>    
+    <li><a href="tel:+6082256685">Angkatan Pertahanan Awam Malaysia (Ibu Pejabat Negeri)</a></li>
+    <li><a href="tel:+6082251478">Angkatan Pertahanan Awam Malaysia (Bahagian Kuching)</a></li>
+    <li><a href="tel:+6082311357">National Security Council (MKN)</a></li>
+  </ul>
+
+  <h3>Search and Rescue</h3>
+  <ul>
+    <li><a href="tel:+6082484159">Jabatan Laut Wilayah Sarawak</a></li>
+    <li><a href="tel:+6082483470">Jabatan Laut Wilayah Sarawak</a></li>
+    <li><a href="tel:+6082438314">Jabatan Laut Wilayah Sarawak</a></li>
+    <li><a href="tel:+6082432540">Malaysian Maritime Enforcement Agency (APMM)</a></li>
+    <li><a href="tel:+6082587905">RMAF Fire Rescue KIA</a></li>
+    <li><a href="tel:+6082587999">RMAF Fire Rescue KIA</a></li>
+  </ul>
+
+  <h3>Ambulance Services</h3>
+  <ul>
+    <li><a href="tel:+6082240907">St. John Ambulance</a></li>
+    <li><a href="tel:+6082240610">Red Crescent Society</a></li>    
+  </ul>
+
+  <h3>Hospitals and Medical Specialist</h3>
+  <ul>
+    <li><a href="tel:+6082276666">Sarawak General Hospital (SGH) – Emergency and Trauma Department</a></li>   
+  </ul>
+
+  <h3>Civil Aviation</h3>
+  <ul>
+    <li><a href="tel:+6082457979">Civil Aviation Authority of Malaysia (CAAM) KIA Tower</a></li>
+    <li><a href="tel:+60388921071">Aviation Accident Investigation Bureau (AAIB)</a></li>    
+    <li><a href="tel:+60388928080">Aviation Accident Investigation Bureau (AAIB) Hotline 24/7</a></li>
+  </ul>
+
+  <h3>Airport Authorities</h3>
+  <ul>
+    <li><a href="tel:+6082454242">Aviation Security KIA</a></li>
+    <li><a href="tel:+6082454242">Terminal Operations KIA</a></li>
+    <li><span style="color:black;">Crisis Command Centre</span></li>
+  </ul>
+
+  <h3>Government Agencies</h3>
+  <ul>
+    <li><a href="tel:+6082576105">MAQIS Airport KIA</a></li>
+    <li><a href="tel:+6082457510">Malaysia Immigration Department</a></li>
+    <li><a href="tel:+60824725133">Royal Malaysian Customs Department</a></li>
+    <li><a href="tel:+6082456360">Royal Malaysian Customs Department</a></li>
+    <li><a href="tel:+6082456360">Royal Malaysian Customs Department</a></li>
+  </ul>
+
+  <h3>National Crisis Centre</h3>
+  <ul>
+    <li><a href="tel:+6082443991">State Disaster Management Committee (SDMC)</a></li>    
+  </ul>
+
+</body>
+</html>
